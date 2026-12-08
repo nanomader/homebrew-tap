@@ -1,5 +1,17 @@
 # Nanomader's Homebrew tap
 
+## Night Shift Coordinator
+
+Run prepared Codex tasks in separate Git worktrees. Homebrew builds the CLI
+from the tagged source on macOS and Linux. [Night Shift Coordinator](https://github.com/nanomader/night-shift-coordinator)
+
+```sh
+brew install nanomader/tap/night-shift-coordinator
+nsc --version
+```
+
+## Search Stack
+
 Install [Search Stack](https://github.com/nanomader/search-stack), a free desktop
 app for comparing live search engines side by side:
 
@@ -22,7 +34,9 @@ Uninstalling keeps your app settings and browser profiles.
 
 ## Maintenance
 
-Installers are built and tested locally, then uploaded to GitHub Releases.
+The Night Shift Coordinator formula uses the source archive and SHA256 for its GitHub release.
+
+Desktop installers are built and tested locally, then uploaded to GitHub Releases.
 Update the cask's version and SHA-256 checksum after publishing a tested release.
 GitHub Actions remains disabled for this repository; no hosted build service is needed.
 
