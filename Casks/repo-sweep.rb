@@ -1,6 +1,6 @@
 cask "repo-sweep" do
-  version "0.6.0"
-  sha256 "0e1d621bf83827028734b4bd4692938a4fc7c94b790733fe13b9cbaecad67ede"
+  version "0.7.0"
+  sha256 "aeb400bf6f01606e550eddfff6a1b5e8e2fe11579b2516cb65ae16646e3d6bd9"
 
   url "https://github.com/nanomader/repo-sweep/releases/download/v#{version}/repo-sweep-#{version}.dmg"
   name "Repo Sweep"
