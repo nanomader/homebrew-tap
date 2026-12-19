@@ -1,5 +1,19 @@
 # Nanomader's Homebrew tap
 
+## TokenQuilt
+
+Show ChatGPT and Claude Code activity on a GitHub profile. [TokenQuilt](https://github.com/nanomader/tokenquilt) supports JSON output and daily updates on macOS.
+
+```sh
+brew install nanomader/tap/tokenquilt
+tokenquilt status --json
+tokenquilt preview -o preview.svg
+```
+
+If Homebrew requires trust, review [the formula](Formula/tokenquilt.rb) and use `brew trust --formula nanomader/tap/tokenquilt` to approve just TokenQuilt.
+
+Run `tokenquilt setup YOUR_LOGIN` to check the destination. Add `--publish` to publish the SVG. On Linux, add `--manual` to use your own schedule.
+
 ## repo-huddle
 
 Ask coding agents about your repositories in a shared web chat. [repo-huddle](https://github.com/nanomader/repo-huddle)
