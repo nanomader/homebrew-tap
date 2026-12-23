@@ -1,8 +1,8 @@
 class ReadBeforeInstall < Formula
   desc "Skill that makes coding agents review other skills before installing them"
   homepage "https://github.com/nanomader/read-before-install"
-  url "https://github.com/nanomader/read-before-install/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "b6a2d85ee694d8999b5726401622900463c7922c7a5812fafec94f16f1740101"
+  url "https://github.com/nanomader/read-before-install/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "0d4aa7c5327a9119f0d475ff547268da4dbee1a427729fd543976d9587b0b049"
   license "MIT"
 
   def install
