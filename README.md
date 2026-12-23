@@ -1,5 +1,17 @@
 # Nanomader's Homebrew tap
 
+## Read before install
+
+Make your coding agent review a new skill before it installs it. [Read before install](https://github.com/nanomader/read-before-install)
+
+```sh
+brew install nanomader/tap/read-before-install
+mkdir -p ~/.claude/skills
+ln -s "$(brew --prefix)/opt/read-before-install/share/read-before-install" ~/.claude/skills/
+```
+
+For Codex, use `~/.agents/skills` instead of `~/.claude/skills`.
+
 ## TokenQuilt
 
 Show ChatGPT and Claude Code activity on a GitHub profile. [TokenQuilt](https://github.com/nanomader/tokenquilt) supports JSON output and daily updates on macOS.
