@@ -10,7 +10,7 @@ mkdir -p ~/.claude/skills
 ln -s "$(brew --prefix)/opt/read-before-install/share/read-before-install" ~/.claude/skills/
 ```
 
-For Codex, use `~/.agents/skills` instead of `~/.claude/skills`.
+For Codex, use `~/.agents/skills` instead of `~/.claude/skills`, and add [one line to your `AGENTS.md`](https://github.com/nanomader/read-before-install#install). Without it, Codex may install before you can answer.
 
 ## TokenQuilt
 
