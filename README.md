@@ -14,7 +14,7 @@ For Codex, use `~/.agents/skills` instead of `~/.claude/skills`, and add [one li
 
 ## TokenQuilt
 
-Show ChatGPT and Claude Code activity on a GitHub profile. [TokenQuilt](https://github.com/nanomader/tokenquilt) supports JSON output and daily updates on macOS.
+Show ChatGPT, Claude Code, Antigravity CLI and Grok Build activity on a GitHub profile. [TokenQuilt](https://github.com/nanomader/tokenquilt) combines approved ChatGPT accounts and updates daily on macOS. Version 3 requires a new setup.
 
 ```sh
 brew install nanomader/tap/tokenquilt

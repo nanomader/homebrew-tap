@@ -1,8 +1,8 @@
 class Tokenquilt < Formula
-  desc "Publish ChatGPT and Claude Code activity on a GitHub profile"
+  desc "Publish coding agent token activity on a GitHub profile"
   homepage "https://github.com/nanomader/tokenquilt"
-  url "https://github.com/nanomader/tokenquilt/archive/refs/tags/v2.0.0.tar.gz"
-  sha256 "2d8a7ae0ba49674d4cfb33a9c8971af0dd45ee4864a9937647f435b86a7b49e4"
+  url "https://github.com/nanomader/tokenquilt/archive/refs/tags/v3.0.0.tar.gz"
+  sha256 "6e573f5c812eceaaf734c9fa852e81e93f2f5605a3bc18106c553d762379b325"
   license "MIT"
 
   depends_on "gh"
